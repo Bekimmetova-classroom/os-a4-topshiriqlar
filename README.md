@@ -140,4 +140,5 @@ PR avtomatik yangilanadi.
 | 4 | Homidov Abdukamol | SRM002-2 | TURBO JANG! — 3D poyga va parkovka o'yini | https://github.com/Abdukamol0870/os-a4-homidov |
 | 5 | Ravshanov Rustamjon | SRM002-2 | Ilon arenasi (o'yin) | https://github.com/Rustam0614/os-a4-ravshanov |
 | 6 | Tohtamishova Mehribon | SRM002-2 | Kutubxona kitoblarini boshqarish tizimi (C) | https://github.com/tokhtamishovamehribon-jpg/os-a4-topshiriqlar |
-| 7 | Amirov Otabek | SMR001-3 | Fayl deskriptorlari (open, read, write, close) asosida log analizatori | https://github.com/Otash-dasturchi-1/os-a4-amirov |
+| 7 | Jabbarbergenov Inamjon | SRM001-3 | Mini Shell: fork/exec/wait, pipe va yo'naltirish | https://github.com/Inamjon/os-a4-jabbarbergenov |
+| 8 | Amirov Otabek | SMR001-3 | Fayl deskriptorlari (open, read, write, close) asosida log analizatori | https://github.com/Otash-dasturchi-1/os-a4-amirov |
