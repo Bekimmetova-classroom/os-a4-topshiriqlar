@@ -142,3 +142,4 @@ PR avtomatik yangilanadi.
 | 6 | Tohtamishova Mehribon | SRM002-2 | Kutubxona kitoblarini boshqarish tizimi (C) | https://github.com/tokhtamishovamehribon-jpg/os-a4-topshiriqlar |
 | 7 | Jabbarbergenov Inamjon | SRM001-3 | Mini Shell: fork/exec/wait, pipe va yo'naltirish | https://github.com/Inamjon/os-a4-jabbarbergenov |
 | 8 | Ozodov Xudoyshukur | SRM002-2 | OxfOS: noldan yozilgan grafik operatsion tizim (C, Assembly) | https://github.com/ozod0VMRX/os-a4-ozodov |
+| 9 | Seytmanov Samad | SRM003-2 | Sudoku Game | https://github.com/seytmanov/os-a4-seytmanov |
