@@ -141,4 +141,5 @@ PR avtomatik yangilanadi.
 | 5 | Ravshanov Rustamjon | SRM002-2 | Ilon arenasi (o'yin) | https://github.com/Rustam0614/os-a4-ravshanov |
 | 6 | Tohtamishova Mehribon | SRM002-2 | Kutubxona kitoblarini boshqarish tizimi (C) | https://github.com/tokhtamishovamehribon-jpg/os-a4-topshiriqlar |
 | 7 | Jabbarbergenov Inamjon | SRM001-3 | Mini Shell: fork/exec/wait, pipe va yo'naltirish | https://github.com/Inamjon/os-a4-jabbarbergenov |
+| 8 | Sapartosheva Saida | DIF 316-24 | Mini Shell (fork, execvp, waitpid) | https://github.com/Saida1404/mini-shell-os |
 | 8 | Ozodov Xudoyshukur | SRM002-2 | OxfOS: noldan yozilgan grafik operatsion tizim (C, Assembly) | https://github.com/ozod0VMRX/os-a4-ozodov |
