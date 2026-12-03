@@ -14,13 +14,13 @@ Mavzu namunalari:
 - Jarayonlar: `fork()`, `exec()`, `wait()` — mini shell
 - Operatsion tizim qurish
 - Fayl tizimi: katalogni rekursiv aylanish, fayl nusxalash utilitasi
-- Game yokida robototexnika loyihasi
+- O'yin yoki robototexnika loyihasi
 
 O'zingiz boshqa mavzu taklif qilishingiz mumkin.
 
 ---
 
-##  1-qadam: Loyihangizni o'z GitHub'ingizga yuklang
+## 1-qadam: Loyihangizni o'z GitHub'ingizga yuklang
 
 Loyiha reposida quyidagilar bo'lishi shart:
 - `.c` fayllar (kod)
@@ -37,7 +37,9 @@ gh repo create os-a4-<familiya> --public --source=. --push
 
 ---
 
-##  2-qadam: Shu repodagi jadvalga o'zingizni qo'shing
+## 2-qadam: Shu repodagi jadvalga o'zingizni qo'shing
+
+> ⚠️ Jadvallar **guruhlar bo'yicha alohida**. Faqat **o'z guruhingiz jadvalining oxiriga** qator qo'shing. Boshqa guruh jadvaliga tegmang.
 
 **1. Fork va clone**
 
@@ -49,32 +51,35 @@ cd os-a4-topshiriqlar
 git remote add upstream https://github.com/Bekimmetova-classroom/os-a4-topshiriqlar.git
 ```
 
-**2. Branch oching va jadval OXIRIGA qator qo'shing**
+**2. Eng yangi holatdan branch oching** (conflict kamayishi uchun)
 
 ```bash
-git checkout -b <guruh>-<familiya>
+git fetch upstream
+git checkout -b <guruh>-<familiya> upstream/main
 ```
 
-`README.md` ni oching, eng oxirgi qatordan keyin yozing:
+**3. O'z guruhingiz jadvalining OXIRIGA qator qo'shing**
+
+`README.md` ni oching, pastdagi **"Topshirganlar ro'yxati"** bo'limida o'z guruhingizni toping va jadvalning eng oxirgi qatoridan keyin yozing (`#` — oxirgi raqam + 1):
 
 ```
-| 1 | Familiya Ism | SRM002-2 | Mavzu | https://github.com/<USERNAME>/os-a4-<familiya> |
+| 8 | Familiya Ism | Mavzu | https://github.com/<USERNAME>/os-a4-<familiya> |
 ```
 
 ```bash
 git add README.md
-git commit -m "SRM002-2 Familiya Ism qo'shildi"
+git commit -m "<guruh> Familiya Ism qo'shildi"
 git push origin <guruh>-<familiya>
 ```
 
-**3. Pull Request oching**
+**4. Pull Request oching**
 
 GitHub'da o'z fork'ingizga kiring → **Compare & pull request**.
-Sarlavha: `SRM002-2 Familiya Ism`
+Sarlavha: `<guruh> Familiya Ism` (masalan: `SRM002-2 Familiya Ism`)
 
 ---
 
-##  3-qadam: Merge conflict chiqsa
+## 3-qadam: Merge conflict chiqsa
 
 Agar PR'da **"This branch has conflicts"** yozuvi chiqsa — demak sizdan oldin boshqa talaba qo'shilgan. Uni o'zingiz hal qilasiz:
 
@@ -87,16 +92,16 @@ git merge upstream/main
 
 ```
 <<<<<<< HEAD
-| 1 | Sizning qatoringiz |
+| 9 | Sizning qatoringiz | ... |
 =======
-| 1 | Boshqa talabaning qatori |
+| 9 | Boshqa talabaning qatori | ... |
 >>>>>>> upstream/main
 ```
 
 Nima qilish kerak:
 1. `<<<<<<<`, `=======`, `>>>>>>>` qatorlarini o'chiring
 2. **IKKALA qatorni ham qoldiring** — avval `main`dagisi, keyin sizniki
-3. O'z raqamingizni to'g'rilang
+3. O'z raqamingizni to'g'rilang (oxirgi raqam + 1)
 
 ```bash
 git add README.md
@@ -108,9 +113,10 @@ PR avtomatik yangilanadi.
 
 ---
 
-##  Qoidalar
+## Qoidalar
 
 - Boshqa talabaning qatorini **o'chirmang va o'zgartirmang** — bunday PR qaytariladi
+- Faqat **o'z guruhingiz** jadvaliga qo'shiling
 - Bitta talaba — bitta PR
 - Loyiha reposi **public** bo'lishi kerak
 - Deadline'dan keyin kelgan PR'lar baholanmaydi
@@ -118,20 +124,47 @@ PR avtomatik yangilanadi.
 
 ---
 
-##  Baholash
+## Baholash
 
 | Mezon | Ball |
 |-------|------|
-| Dastur ishlaydi va mavzuga mos 
-| Kod sifati va izohlar
-| Loyiha README va Makefile 
-| To'g'ri PR va conflict'ni hal qilish 
-| Himoya (savollarga javob)
+| Dastur ishlaydi va mavzuga mos | 20 |
+| Kod sifati va izohlar | 20 |
+| Loyiha README va Makefile | 20 |
+| To'g'ri PR va conflict'ni hal qilish | 20 |
+| Himoya (savollarga javob) | 20 |
+| **Jami** | **100** |
 
 ---
 
-##  Topshirganlar ro'yxati
+## Topshirganlar ro'yxati
 
-| # | F.I.Sh | Guruh | Mavzu | Repo |
-|---|--------|-------|-------|------|
-| 0 | Bekimmetova Durdona | O'qituvchi | Namuna | https://github.com/Bekimmetova |
+### O'qituvchi (namuna)
+
+| # | F.I.Sh | Mavzu | Repo |
+|---|--------|-------|------|
+| 0 | Bekimmetova Durdona | Namuna | https://github.com/Bekimmetova |
+
+### SRM001-3
+
+| # | F.I.Sh | Mavzu | Repo |
+|---|--------|-------|------|
+| 1 | Jabbarbergenov Inamjon | Mini Shell: fork/exec/wait, pipe va yo'naltirish | https://github.com/Inamjon/os-a4-jabbarbergenov |
+
+### SRM002-2
+
+| # | F.I.Sh | Mavzu | Repo |
+|---|--------|-------|------|
+| 1 | Xurramov Behruz | UzKey | https://github.com/BehruzXurramov/UzKey |
+| 2 | Amirqulov Bahromjon | Mini Shell (Sodda buyruqlar interpretatori) | https://github.com/AmirqulovBaxromjon/os-a4-amirqulov |
+| 3 | Homidov Abdukamol | TURBO JANG! — 3D poyga va parkovka o'yini | https://github.com/Abdukamol0870/os-a4-homidov |
+| 4 | Ravshanov Rustamjon | Ilon arenasi (o'yin) | https://github.com/Rustam0614/os-a4-ravshanov |
+| 5 | Tohtamishova Mehribon | Kutubxona kitoblarini boshqarish tizimi (C) | https://github.com/tokhtamishovamehribon-jpg/os-a4-topshiriqlar |
+| 6 | Sapartosheva Saida | Mini Shell (fork, execvp, waitpid) | https://github.com/Saida1404/mini-shell-os |
+| 7 | Ozodov Xudoyshukur | OxfOS: noldan yozilgan grafik operatsion tizim (C, Assembly) | https://github.com/ozod0VMRX/os-a4-ozodov |
+
+### SRM003-2
+
+| # | F.I.Sh | Mavzu | Repo |
+|---|--------|-------|------|
+| 1 | Seytmanov Samad | Sudoku Game | https://github.com/seytmanov/os-a4-seytmanov |
