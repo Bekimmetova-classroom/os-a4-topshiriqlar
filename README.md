@@ -163,6 +163,7 @@ PR avtomatik yangilanadi.
 | 5 | Tohtamishova Mehribon | Kutubxona kitoblarini boshqarish tizimi (C) | https://github.com/tokhtamishovamehribon-jpg/os-a4-topshiriqlar |
 | 6 | Sapartosheva Saida | Mini Shell (fork, execvp, waitpid) | https://github.com/Saida1404/mini-shell-os |
 | 7 | Ozodov Xudoyshukur | OxfOS: noldan yozilgan grafik operatsion tizim (C, Assembly) | https://github.com/ozod0VMRX/os-a4-ozodov |
+| 8 | Xoldarov Ozodbek | Jarvis: qo'l ishoralari bilan kompyuterni boshqarish (ko'p jarayonli va ko'p oqimli) | https://github.com/ozodbekxoldarov/os-a4-xoldarov |
 
 ### SRM003-2
 
