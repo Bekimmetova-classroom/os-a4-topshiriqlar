@@ -182,4 +182,4 @@ PR avtomatik yangilanadi.
 | 8 | Sapartosheva Saida | SRM002-2 | Mini Shell (fork, execvp, waitpid) | https://github.com/Saida1404/mini-shell-os |
 | 8 | Ozodov Xudoyshukur | SRM002-2 | OxfOS: noldan yozilgan grafik operatsion tizim (C, Assembly) | https://github.com/ozod0VMRX/os-a4-ozodov |
 | 9 | Seytmanov Samad | SRM003-2 | Sudoku Game | https://github.com/seytmanov/os-a4-seytmanov |
-| 10 | Shahlo | SRM002-2 | TaskMaster (C tilida jarayonlar boshqaruvi) | https://github.com/Shahlo-2005/os-a4-taskmaster |
+| 10 |Baxritdinova Shahlo | SRM002-2 | TaskMaster (C tilida jarayonlar boshqaruvi) | https://github.com/Shahlo-2005/os-a4-taskmaster |
