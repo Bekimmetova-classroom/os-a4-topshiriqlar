@@ -169,6 +169,7 @@ PR avtomatik yangilanadi.
 | # | F.I.Sh | Mavzu | Repo |
 |---|--------|-------|------|
 | 1 | Seytmanov Samad | Sudoku Game | https://github.com/seytmanov/os-a4-seytmanov |
+| 2 | Xusanov Xurshid | Mini Shell (fork, execvp, waitpid, pipe) | https://github.com/xmxurshid15-lgtm/Xusanov-Xurshid |
 =======
 | # | F.I.Sh | Guruh | Mavzu | Repo |
 |---|--------|-------|-------|------|
