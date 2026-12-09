@@ -169,6 +169,7 @@ PR avtomatik yangilanadi.
 | # | F.I.Sh | Mavzu | Repo |
 |---|--------|-------|------|
 | 1 | Seytmanov Samad | Sudoku Game | https://github.com/seytmanov/os-a4-seytmanov |
+| 2 | Toshqulov Sardor | SimpleOS — 32-bit x86 operatsion tizim (C, Assembly) | https://github.com/s3drik/os-a4-toshqulov |
 =======
 | # | F.I.Sh | Guruh | Mavzu | Repo |
 |---|--------|-------|-------|------|
