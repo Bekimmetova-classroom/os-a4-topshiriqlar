@@ -181,5 +181,6 @@ PR avtomatik yangilanadi.
 | 7 | Jabbarbergenov Inamjon | SRM001-3 | Mini Shell: fork/exec/wait, pipe va yo'naltirish | https://github.com/Inamjon/os-a4-jabbarbergenov |
 | 8 | Sapartosheva Saida | SRM002-2 | Mini Shell (fork, execvp, waitpid) | https://github.com/Saida1404/mini-shell-os |
 | 8 | Ozodov Xudoyshukur | SRM002-2 | OxfOS: noldan yozilgan grafik operatsion tizim (C, Assembly) | https://github.com/ozod0VMRX/os-a4-ozodov |
+| 9 | Sapartosheva Saida | SRM002-2 | Qishloq bolalari uchun oflayn ta'lim tizimi (C) | https://github.com/Saida1404/Education |
 | 9 | Seytmanov Samad | SRM003-2 | Sudoku Game | https://github.com/seytmanov/os-a4-seytmanov |
 >>>>>>> 9cb6dfdd42f93c0512f41f26496c4195d8f80144
