@@ -206,7 +206,7 @@ PR avtomatik yangilanadi.
 
 | # | F.I.Sh | Mavzu haqida | Repo |
 |---|--------|-------|------|
-| 1 | Abdullayev Ahmadjon |  |  |
+| 1 | Abdullayev Ahmadjon | fstool — katalogni rekursiv aylanib daraxt chiqaradi, fayl qidiradi, statistika hisoblaydi va fayl nusxalaydi | https://github.com/akhmad7606/os-a4-abdullayev |
 | 2 | Abdullayev Hasan | Quoridor — 2 kishilik strategik stol o'yini | https://github.com/abdullayevhasan/os-a4-quoridor-abdullayevhasan |
 | 3 | Abdullayev Husan |  |  |
 | 4 | Abdushukurov A'zamxo'ja |  |  |
