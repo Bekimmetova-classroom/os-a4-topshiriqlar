@@ -37,9 +37,9 @@ gh repo create os-a4-<familiya> --public --source=. --push
 
 ---
 
-## 2-qadam: Shu repodagi jadvalga o'zingizni qo'shing
+## 2-qadam: Shu repodagi jadvalda o'z qatoringizni to'ldiring
 
-> ⚠️ Jadvallar **guruhlar bo'yicha alohida**. Faqat **o'z guruhingiz jadvalining oxiriga** qator qo'shing. Boshqa guruh jadvaliga tegmang.
+> ⚠️ Jadvallar **guruhlar bo'yicha alohida**. Har bir talabaning **raqami va F.I.Sh** oldindan yozib qo'yilgan. **Yangi qator qo'shmang**, faqat **o'z guruhingizdagi o'z qatoringizni** to'ldiring. Boshqa qatorlarga tegmang.
 
 **1. Fork va clone**
 
@@ -58,13 +58,23 @@ git fetch upstream
 git checkout -b <guruh>-<familiya> upstream/main
 ```
 
-**3. O'z guruhingiz jadvalining OXIRIGA qator qo'shing**
+**3. O'z qatoringizni toping va to'ldiring**
 
-`README.md` ni oching, pastdagi **"Topshirganlar ro'yxati"** bo'limida o'z guruhingizni toping va jadvalning eng oxirgi qatoridan keyin yozing (`#` — oxirgi raqam + 1):
+`README.md` ni oching, pastdagi **"Topshirganlar ro'yxati"** bo'limida o'z guruhingizni toping, undan **o'z raqamingiz va ism-familiyangizni** toping. Shu qatorning **Mavzu** katagiga **dastur nomi va u nima qilishini** (1-2 jumla), **Repo** katagiga GitHub havolangizni yozing:
+
+Oldin:
 
 ```
-| 8 | Familiya Ism | Mavzu | https://github.com/<USERNAME>/os-a4-<familiya> |
+| 8 | Familiya Ism | | |
 ```
+
+Keyin:
+
+```
+| 8 | Familiya Ism | Dastur nomi — dastur nima qilishi | https://github.com/<USERNAME>/os-a4-<familiya> |
+```
+
+Butun qator bitta satrda bo'lsin, Mavzu ichida `|` belgisini ishlatmang.
 
 ```bash
 git add README.md
@@ -81,7 +91,7 @@ Sarlavha: `<guruh> Familiya Ism` (masalan: `SRM002-2 Familiya Ism`)
 
 ## 3-qadam: Merge conflict chiqsa
 
-Agar PR'da **"This branch has conflicts"** yozuvi chiqsa — demak sizdan oldin boshqa talaba qo'shilgan. Uni o'zingiz hal qilasiz:
+Agar PR'da **"This branch has conflicts"** yozuvi chiqsa — demak sizdan oldin yoningizdagi qatorni boshqa talaba to'ldirgan. Uni o'zingiz hal qilasiz:
 
 ```bash
 git fetch upstream
@@ -92,16 +102,16 @@ git merge upstream/main
 
 ```
 <<<<<<< HEAD
-| 9 | Sizning qatoringiz | ... |
+| 9 | Sizning Ismingiz | Sizning dasturingiz | https://github.com/siz/... |
 =======
-| 9 | Boshqa talabaning qatori | ... |
+| 9 | Sizning Ismingiz | | |
 >>>>>>> upstream/main
 ```
 
 Nima qilish kerak:
 1. `<<<<<<<`, `=======`, `>>>>>>>` qatorlarini o'chiring
-2. **IKKALA qatorni ham qoldiring** — avval `main`dagisi, keyin sizniki
-3. O'z raqamingizni to'g'rilang (oxirgi raqam + 1)
+2. **Boshqa talabalarning to'ldirilgan qatorlari** `main`dagidek qolsin, **sizning qatoringiz** esa to'ldirilgan holda bo'lsin
+3. Raqamlar va ism-familiyalar o'zgarmasligi kerak
 
 ```bash
 git add README.md
@@ -116,7 +126,7 @@ PR avtomatik yangilanadi.
 ## Qoidalar
 
 - Boshqa talabaning qatorini **o'chirmang va o'zgartirmang** — bunday PR qaytariladi
-- Faqat **o'z guruhingiz** jadvaliga qo'shiling
+- Faqat **o'z guruhingizdagi o'z qatoringizni** to'ldiring, yangi qator qo'shmang
 - Bitta talaba — bitta PR
 - Loyiha reposi **public** bo'lishi kerak
 - Deadline'dan keyin kelgan PR'lar baholanmaydi
@@ -126,18 +136,19 @@ PR avtomatik yangilanadi.
 
 ## Baholash
 
-| Mezon | Ball |
-|-------|------|
-| Dastur ishlaydi va mavzuga mos | 20 |
-| Kod sifati va izohlar | 20 |
-| Loyiha README va Makefile | 20 |
-| To'g'ri PR va conflict'ni hal qilish | 20 |
-| Himoya (savollarga javob) | 20 |
-| **Jami** | **100** |
+| Mezon |  
+|-------|
+| Dastur ishlaydi va mavzuga mos | 
+| Kod sifati va izohlar | 
+| Loyiha README va Makefile | 
+| To'g'ri PR va conflict'ni hal qilish | 
+| Himoya (savollarga javob) |
 
 ---
 
 ## Topshirganlar ro'yxati
+
+> Faqat **o'z raqamingiz** qatorining **Mavzu haqida** va **Repo** ustunlarini to'ldiring. Boshqa qatorlarga tegmang.
 
 ### O'qituvchi (namuna)
 
@@ -147,25 +158,73 @@ PR avtomatik yangilanadi.
 
 ### SRM001-3
 
-| # | F.I.Sh | Mavzu | Repo |
+| # | F.I.Sh | Mavzu haqida | Repo |
 |---|--------|-------|------|
-| 1 | Jabbarbergenov Inamjon | Mini Shell: fork/exec/wait, pipe va yo'naltirish | https://github.com/Inamjon/os-a4-jabbarbergenov |
+| 1 | Abdujabborov Muhammadqodir |  |  |
+| 2 | Amirov Otabek |  |  |
+| 3 | Amirqulov Bahromjon | Mini Shell (Sodda buyruqlar interpretatori) | https://github.com/AmirqulovBaxromjon/os-a4-amirqulov |
+| 4 | Hasanov Azizbek |  |  |
+| 5 | Ilhomiddinov Javlon |  |  |
+| 6 | Ilxamboyev Ikromjon |  |  |
+| 7 | Jabbarbergenov Inamjan | Mini Shell: fork/exec/wait, pipe va yo'naltirish | https://github.com/Inamjon/os-a4-jabbarbergenov |
+| 8 | Kubayev Umurzok |  |  |
+| 9 | Mirzapo'latov Ma'murjon |  |  |
+| 10 | Miyliboyev Og'abek |  |  |
+| 11 | Nishanov Abubakir |  |  |
+| 12 | Norimboyev Azizjon |  |  |
+| 13 | Oralov Fayzulla |  |  |
+| 14 | Qurbonaliyev Nurulloh |  |  |
+| 15 | Ravshanov Rustamjon | Ilon arenasi (o'yin) | https://github.com/Rustam0614/os-a4-ravshanov |
+| 16 | Umarbekov Boburmirzo |  |  |
 
 ### SRM002-2
 
-| # | F.I.Sh | Mavzu | Repo |
+| # | F.I.Sh | Mavzu haqida | Repo |
 |---|--------|-------|------|
-| 1 | Xurramov Behruz | UzKey | https://github.com/BehruzXurramov/UzKey |
-| 2 | Amirqulov Bahromjon | Mini Shell (Sodda buyruqlar interpretatori) | https://github.com/AmirqulovBaxromjon/os-a4-amirqulov |
-| 3 | Homidov Abdukamol | TURBO JANG! — 3D poyga va parkovka o'yini | https://github.com/Abdukamol0870/os-a4-homidov |
-| 4 | Ravshanov Rustamjon | Ilon arenasi (o'yin) | https://github.com/Rustam0614/os-a4-ravshanov |
-| 5 | Tohtamishova Mehribon | Kutubxona kitoblarini boshqarish tizimi (C) | https://github.com/tokhtamishovamehribon-jpg/os-a4-topshiriqlar |
-| 6 | Sapartosheva Saida | Mini Shell (fork, execvp, waitpid) | https://github.com/Saida1404/mini-shell-os |
-| 7 | Ozodov Xudoyshukur | OxfOS: noldan yozilgan grafik operatsion tizim (C, Assembly) | https://github.com/ozod0VMRX/os-a4-ozodov |
-| 8 | Abdullayev Hasan | Quoridor — 2 kishilik strategik stol o'yini | https://github.com/abdullayevhasan/os-a4-quoridor-abdullayevhasan |
+| 1 | Abdullajonov Azimjon |  |  |
+| 2 | Abduvahobov Boburbek |  |  |
+| 3 | Baxtiyorov Ixtiyor |  |  |
+| 4 | Bo'tayev Muxammad Yusuf |  |  |
+| 5 | Bobonazarov Shohjahon |  |  |
+| 6 | Halimov Sarvarbek |  |  |
+| 7 | Homidov Abdukamol | TURBO JANG! — 3D poyga va parkovka o'yini | https://github.com/Abdukamol0870/os-a4-homidov |
+| 8 | Ilxomjonov Abdullo |  |  |
+| 9 | Komilov Jahongir |  |  |
+| 10 | Mamasoliyev Diyorbek |  |  |
+| 11 | Mirazov Xusan |  |  |
+| 12 | Nasrillayev Sunnatillo |  |  |
+| 13 | Ochilov Ozodbek |  |  |
+| 14 | Ozodov Xudoyshukur | OxfOS: noldan yozilgan grafik operatsion tizim (C, Assembly) | https://github.com/ozod0VMRX/os-a4-ozodov |
+| 15 | Ravshanov Ravshanbek |  |  |
+| 16 | Safarboyev Sarvar |  |  |
+| 17 | Suyundikov Javlonbek |  |  |
+| 18 | Xoldarov Ozodbek |  |  |
+| 19 | Yo'ldoshev G'olib |  |  |
+| 20 | Yusupov Muzrobjon |  |  |
 
 ### SRM003-2
 
-| # | F.I.Sh | Mavzu | Repo |
+| # | F.I.Sh | Mavzu haqida | Repo |
 |---|--------|-------|------|
-| 1 | Seytmanov Samad | Sudoku Game | https://github.com/seytmanov/os-a4-seytmanov |
+| 1 | Abdullayev Ahmadjon |  |  |
+| 2 | Abdullayev Hasan | Quoridor — 2 kishilik strategik stol o'yini | https://github.com/abdullayevhasan/os-a4-quoridor-abdullayevhasan |
+| 3 | Abdullayev Husan |  |  |
+| 4 | Abdushukurov A'zamxo'ja |  |  |
+| 5 | Achilov Jasur |  |  |
+| 6 | Avazbekov Sayfulla |  |  |
+| 7 | Baxritdinova Shahlo |  |  |
+| 8 | Beknazarov Ilyos |  |  |
+| 9 | Hasanov Jo'rabek |  |  |
+| 10 | Jo'rayev Sardorbek |  |  |
+| 11 | Murodov Faxriddin |  |  |
+| 12 | Qurbonmurodov Behruz |  |  |
+| 13 | Sapartosheva Saida | Mini Shell (fork, execvp, waitpid) | https://github.com/Saida1404/mini-shell-os |
+| 14 | Seytmanov Samad | Sudoku Game | https://github.com/seytmanov/os-a4-seytmanov |
+| 15 | To'xtayev Dilshod |  |  |
+| 16 | Tokhtamishova Mekhribonu | Kutubxona kitoblarini boshqarish tizimi (C) | https://github.com/tokhtamishovamehribon-jpg/os-a4-topshiriqlar |
+| 17 | Toshqulov Sardor |  |  |
+| 18 | Xolboyev Anvarbek |  |  |
+| 19 | Xoliqov Fazliddin |  |  |
+| 20 | Xurramov Behruz | UzKey | https://github.com/BehruzXurramov/UzKey |
+| 21 | Xusanov Xurshid |  |  |
+| 22 | Yo'ldoshova Sabina |  |  |
