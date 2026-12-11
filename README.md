@@ -192,7 +192,7 @@ PR avtomatik yangilanadi.
 | 9 | Komilov Jahongir |  |  |
 | 10 | Mamasoliyev Diyorbek |  |  |
 | 11 | Mirazov Xusan |  |  |
-||12 | Nasrullayev Sunnatillo | SRM002-2 | X va O o‘yini (C + WebAssembly) | https://github.com/Suncik/os-a4-nasrullayev_1 |
+| 12 | Nasrullayev Sunnatillo | SRM002-2 | X va O o‘yini (C + WebAssembly) | https://github.com/Suncik/os-a4-nasrullayev_1 |
 | 13 | Ochilov Ozodbek |  |  |
 | 14 | Ozodov Xudoyshukur | OxfOS: noldan yozilgan grafik operatsion tizim (C, Assembly) | https://github.com/ozod0VMRX/os-a4-ozodov |
 | 15 | Ravshanov Ravshanbek |  |  |
