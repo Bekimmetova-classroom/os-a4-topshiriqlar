@@ -173,7 +173,7 @@ PR avtomatik yangilanadi.
 | 11 | Nishanov Abubakir |  |  |
 | 12 | Norimboyev Azizjon |  |  |
 | 13 | Oralov Fayzulla |  |  |
-| 14 | Qurbonaliyev Nurulloh |  |  |
+| 14 | Qurbonaliyev Nurulloh |PetBozor pro |https://github.com/nurulloh1023/petbozor-pro|
 | 15 | Ravshanov Rustamjon | Ilon arenasi (o'yin) | https://github.com/Rustam0614/os-a4-ravshanov |
 | 16 | Umarbekov Boburmirzo |  |  |
 
