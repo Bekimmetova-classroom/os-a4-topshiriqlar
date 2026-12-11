@@ -183,7 +183,7 @@ PR avtomatik yangilanadi.
 |---|--------|-------|------|
 | 1 | Abdullajonov Azimjon |  |  |
 | 2 | Abduvahobov Boburbek |  |  |
-| 3 | Baxtiyorov Ixtiyor |  |  |
+| 3 | Baxtiyorov Ixtiyor | Snake o`yini | https://github.com/bahtiyarovjamshid362-netizen/os-a4-Baxtiyarov  | 
 | 4 | Bo'tayev Muxammad Yusuf |  |  |
 | 5 | Bobonazarov Shohjahon |  |  |
 | 6 | Halimov Sarvarbek |  |  |
