@@ -164,7 +164,7 @@ PR avtomatik yangilanadi.
 | 2 | Amirov Otabek |  |  |
 | 3 | Amirqulov Bahromjon | Mini Shell (Sodda buyruqlar interpretatori) | https://github.com/AmirqulovBaxromjon/os-a4-amirqulov |
 | 4 | Hasanov Azizbek |  |  |
-| 5 | Ilhomiddinov Javlon |  |  |
+| 5 | Ilhomiddinov Javlon |  |  |  Mini Shell: fork/exec/wait, pipe va yo'naltirish | https://github.com/Usmonovich07/os-a4-Ilhomiddinov |
 | 6 | Ilxamboyev Ikromjon |  |  |
 | 7 | Jabbarbergenov Inamjan | Mini Shell: fork/exec/wait, pipe va yo'naltirish | https://github.com/Inamjon/os-a4-jabbarbergenov |
 | 8 | Kubayev Umurzok |  |  |
