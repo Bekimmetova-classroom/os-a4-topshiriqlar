@@ -175,7 +175,7 @@ PR avtomatik yangilanadi.
 | 13 | Oralov Fayzulla |  |  |
 | 14 | Qurbonaliyev Nurulloh |  |  |
 | 15 | Ravshanov Rustamjon | Ilon arenasi (o'yin) | https://github.com/Rustam0614/os-a4-ravshanov |
-| 16 | Umarbekov Boburmirzo |  |  |
+| 16 | Umarbekov Boburmirzo |  Mini shell — Linux buyruqlarini bajaradi, pipe va yo'naltirishni qo'llaydi | https://github.com/Boburmirzo05/os-a4-umarbekov |
 
 ### SRM002-2
 
