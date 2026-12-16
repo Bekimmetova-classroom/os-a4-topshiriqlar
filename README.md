@@ -190,7 +190,7 @@ PR avtomatik yangilanadi.
 | 7 | Homidov Abdukamol | TURBO JANG! — 3D poyga va parkovka o'yini | https://github.com/Abdukamol0870/os-a4-homidov |
 | 8 | Ilxomjonov Abdullo |  |  |
 | 9 | Komilov Jahongir |  |  |
-| 10 | Mamasoliyev Diyorbek |  |  |
+| 10 | Mamasoliyev Diyorbek | DiyorOS — x86 kompyuterlar uchun C va Assembly tilida yozilgan operatsion tizim: jarayonlar, xotira himoyasi, FAT32 fayl tizimi, grafik oynalar | https://github.com/Diyorchikkk/DiyorOS |
 | 11 | Mirazov Xusan |  |  |
 | 12 | Nasrullayev Sunnatillo | X va O o‘yini (C + WebAssembly) | https://github.com/Suncik/os-a4-nasrullayev_1 |
 | 13 | Ochilov Ozodbek |  |  |
